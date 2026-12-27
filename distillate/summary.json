@@ -15,7 +15,7 @@
       "name": "anti_advertising",
       "bucket": null,
       "legacy_rule_path": "rules/anti_advertising.list",
-      "domains": 411713,
+      "domains": 420604,
       "ip_cidrs": 0,
       "ip_asns": 0,
       "dropped": {}
